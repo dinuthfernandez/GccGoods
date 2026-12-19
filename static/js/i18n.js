@@ -3,7 +3,7 @@ window.I18N = {
   lang: localStorage.getItem("bd_lang") || "en",
   dict: {
     en: {
-      brand: "BAHRAIN DEALS",
+      brand: "GCC FIND GOODS",
       nav_home: "Home",
       nav_categories: "Browse Categories",
       nav_latest: "Latest Listings",
@@ -185,7 +185,7 @@ window.I18N = {
       mob_account: "Account",
     },
     ar: {
-      brand: "صفقات البحرين",
+      brand: "جي سي سي فايند جودز",
       nav_home: "الرئيسية",
       nav_categories: "الأقسام",
       nav_latest: "أحدث الإعلانات",

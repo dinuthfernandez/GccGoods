@@ -1,4 +1,4 @@
-/* BAHRAIN DEALS — Complete SPA Application */
+/* GCC FIND GOODS — Complete SPA Application */
 window.App = {
   state: {
     user: null,
@@ -822,8 +822,8 @@ window.App = {
 
                 <div style="display:flex;flex-direction:column;gap:10px">
                   ${ad.contact_phone ? `<button class="btn btn-dark" id="btn-show-phone">${I18N.t("show_phone")}</button>` : ""}
-                  ${ad.contact_whatsapp ? `<a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/${UI.esc(ad.contact_whatsapp.replace(/[^0-9]/g, ""))}?text=${encodeURIComponent("Hi, I saw your ad on BAHRAIN DEALS: " + ad.title)}">${I18N.t("whatsapp_seller")}</a>` : ""}
-                  ${ad.contact_email ? `<a class="btn btn-outline" href="mailto:${UI.esc(ad.contact_email)}?subject=${encodeURIComponent("BAHRAIN DEALS: " + ad.title)}">${I18N.t("email_seller")}</a>` : ""}
+                  ${ad.contact_whatsapp ? `<a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/${UI.esc(ad.contact_whatsapp.replace(/[^0-9]/g, ""))}?text=${encodeURIComponent("Hi, I saw your ad on GCC FIND GOODS: " + ad.title)}">${I18N.t("whatsapp_seller")}</a>` : ""}
+                  ${ad.contact_email ? `<a class="btn btn-outline" href="mailto:${UI.esc(ad.contact_email)}?subject=${encodeURIComponent("GCC FIND GOODS: " + ad.title)}">${I18N.t("email_seller")}</a>` : ""}
                   ${!this.state.user || this.state.user.id !== ad.user_id ? `<button class="btn btn-outline" id="btn-message-seller">${I18N.t("message_seller")}</button>` : ""}
                 </div>
 
@@ -974,7 +974,7 @@ window.App = {
           API.setToken(res.access_token);
           this.state.user = res.user;
           this.renderChrome();
-          UI.toast("Welcome to BAHRAIN DEALS!");
+          UI.toast("Welcome to GCC FIND GOODS!");
           this.go("#dashboard");
         } catch (err) {
           UI.toast(err.message);

@@ -1,4 +1,4 @@
-"""BAHRAIN DEALS — Main FastAPI Application."""
+"""GCC FIND GOODS — Main FastAPI Application."""
 from pathlib import Path
 
 from fastapi import FastAPI, Request
@@ -71,4 +71,4 @@ def serve_spa(request: Request, full_path: str = ""):
     index_file = STATIC_DIR / "index.html"
     if index_file.exists():
         return HTMLResponse(index_file.read_text(encoding="utf-8"))
-    return HTMLResponse("<h1>BAHRAIN DEALS</h1>", status_code=200)
+    return HTMLResponse("<h1>GCC FIND GOODS</h1>", status_code=200)

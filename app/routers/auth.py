@@ -106,8 +106,8 @@ def register(payload: RegisterRequest, request: Request):
             db,
             user_id,
             "welcome",
-            "Welcome to BAHRAIN DEALS",
-            "مرحباً بك في صفقات البحرين",
+            "Welcome to GCC FIND GOODS",
+            "مرحباً بك في جي سي سي فايند جودز",
             f"Your free account is ready. Verify your email using this link: {verify_link}",
             "حسابك المجاني جاهز الآن. يمكنك تفعيل بريدك الإلكتروني عبر الرابط المرفق.",
             link=verify_link,
@@ -198,8 +198,8 @@ def resend_verification(user: dict = Depends(get_current_user)):
             db,
             user["id"],
             "email_verification",
-            "Verify your BAHRAIN DEALS email",
-            "تفعيل بريدك الإلكتروني في صفقات البحرين",
+            "Verify your GCC FIND GOODS email",
+            "تفعيل بريدك الإلكتروني في جي سي سي فايند جودز",
             f"Use this link to verify your email: {verify_link}",
             "استخدم هذا الرابط لتفعيل بريدك الإلكتروني.",
             link=verify_link,
@@ -221,7 +221,7 @@ def request_password_reset(payload: PasswordResetRequest):
                 (token, expires, user["id"]),
             )
             reset_link = f"{APP_BASE_URL}/#reset-password?token={token}"
-            send_email_notification(email, "Password Reset Request", f"Reset your BAHRAIN DEALS password: {reset_link}")
+            send_email_notification(email, "Password Reset Request", f"Reset your GCC FIND GOODS password: {reset_link}")
     return {"message": "If an account exists for that email, a password reset link has been sent."}
 
 

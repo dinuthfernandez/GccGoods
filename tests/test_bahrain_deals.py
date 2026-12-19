@@ -1,4 +1,4 @@
-"""Comprehensive End-to-End Test Suite for BAHRAIN DEALS."""
+"""Comprehensive End-to-End Test Suite for GCC FIND GOODS."""
 import io
 import os
 import sys
@@ -51,6 +51,9 @@ class BahrainDealsE2ETest(unittest.TestCase):
         r = self.client.get("/api/site/bootstrap")
         self.assertEqual(r.status_code, 200)
         self.assertEqual(len(r.json()["locations"]), 16)
+        self.assertEqual(r.json()["settings"]["site_name"], "GCC FIND GOODS")
+        self.assertEqual(r.json()["settings"]["site_name_ar"], "جي سي سي فايند جودز")
+        self.assertIn("GCC FIND GOODS", r.json()["pages"]["about"]["content_en"])
 
         self.assertEqual(self.client.get("/robots.txt").status_code, 200)
         self.assertEqual(self.client.get("/sitemap.xml").status_code, 200)

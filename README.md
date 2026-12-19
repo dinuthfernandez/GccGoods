@@ -1,4 +1,4 @@
-# BAHRAIN DEALS — Free Classifieds Platform
+# GCC FIND GOODS — Free Classifieds Platform
 
 A minimalist, bilingual (Arabic RTL / English LTR), mobile-first classifieds platform for the Kingdom of Bahrain. Zero payment gateways or subscriptions — 100% free classifieds with direct buyer-seller contact (Phone, Email, WhatsApp) and a full Super Admin Control Panel.
 
@@ -25,7 +25,7 @@ Open `http://localhost:8000` (and `http://localhost:8000/#admin-login` for the S
 
 ### Step A: Set up Supabase Database
 1. Create a new project on [Supabase](https://supabase.com).
-2. In **SQL Editor**, run the files in `sql/` in numerical order, from `001` to `005`.
+2. In **SQL Editor**, run the files in `sql/` in numerical order, from `001` onward.
 3. Go to **Project Settings → Database → Connection String (Session/Transaction Pooler)** and copy the `postgresql://...` URI.
 4. *(Optional for persistent image uploads)* Create a **public** Storage Bucket named `listings-media` in Supabase Storage, and copy your `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`.
 

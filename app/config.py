@@ -12,7 +12,7 @@ UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 DB_PATH = os.getenv("SQLITE_DB_PATH", str(BASE_DIR / "bahrain_deals.db"))
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 
-APP_NAME = os.getenv("APP_NAME", "BAHRAIN DEALS")
+APP_NAME = os.getenv("APP_NAME", "GCC FIND GOODS")
 APP_ENV = os.getenv("APP_ENV", "development")
 APP_SECRET_KEY = os.getenv("APP_SECRET_KEY", "dev-bahrain-deals-secret-key-change-in-prod-2026")
 APP_BASE_URL = os.getenv("APP_BASE_URL", "http://localhost:8000").rstrip("/")

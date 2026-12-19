@@ -1,4 +1,4 @@
-/* Clean API client for BAHRAIN DEALS */
+/* Clean API client for GCC FIND GOODS */
 window.API = {
   getToken() {
     return localStorage.getItem("bd_token") || "";

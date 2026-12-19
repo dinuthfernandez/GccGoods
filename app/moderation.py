@@ -21,7 +21,7 @@ def check_listing_safety(title: str, description: str) -> Tuple[bool, bool, str]
     combined = f"{title}\n{description}".lower()
     for pat in PROHIBITED_PATTERNS:
         if re.search(pat, combined, re.IGNORECASE):
-            return True, True, "Listing violates BAHRAIN DEALS prohibited items policy."
+            return True, True, "Listing violates GCC FIND GOODS prohibited items policy."
 
     for pat in SUSPICIOUS_PATTERNS:
         if re.search(pat, combined, re.IGNORECASE):

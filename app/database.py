@@ -420,8 +420,8 @@ SEED_CATEGORIES = [
 ]
 
 DEFAULT_SETTINGS = {
-    "site_name": "BAHRAIN DEALS",
-    "site_name_ar": "صفقات البحرين",
+    "site_name": "GCC FIND GOODS",
+    "site_name_ar": "جي سي سي فايند جودز",
     "accent_color": "#C8102E",
     "logo_url": "/static/favicon.svg",
     "hero_title_en": "Everything You Need. Right Here in Bahrain.",
@@ -431,8 +431,8 @@ DEFAULT_SETTINGS = {
     "ad_expiry_days": "30",
     "moderation_mode": "auto_approve",  # auto_approve | manual_review
     "duplicate_check_enabled": "true",
-    "seo_title_en": "BAHRAIN DEALS — Free Classifieds & Marketplace in Bahrain",
-    "seo_title_ar": "صفقات البحرين — إعلانات مبوبة مجانية في البحرين",
+    "seo_title_en": "GCC FIND GOODS — Free Classifieds & Marketplace in Bahrain",
+    "seo_title_ar": "جي سي سي فايند جودز — إعلانات مبوبة مجانية في البحرين",
     "seo_description_en": "Buy, sell, find jobs, rent property, and discover services across Bahrain for free.",
     "seo_description_ar": "بع واشترِ وابحث عن وظائف وعقارات وخدمات في البحرين مجاناً.",
     "default_language": "en",
@@ -441,11 +441,11 @@ DEFAULT_SETTINGS = {
 
 DEFAULT_STATIC_PAGES = [
     ("about", "About Us", "من نحن",
-     "BAHRAIN DEALS is Bahrain's modern, free classifieds platform designed to connect buyers, sellers, job seekers, and local businesses across the Kingdom with clarity, speed, and trust.",
-     "صفقات البحرين هي منصة إعلانات مبوبة حديثة ومجانية في مملكة البحرين تهدف إلى ربط المشترين والبائعين والباحثين عن عمل والشركات المحلية بسهولة وسرعة وموثوقية."),
+     "GCC FIND GOODS is Bahrain's modern, free classifieds platform designed to connect buyers, sellers, job seekers, and local businesses across the Kingdom with clarity, speed, and trust.",
+     "جي سي سي فايند جودز هي منصة إعلانات مبوبة حديثة ومجانية في مملكة البحرين تهدف إلى ربط المشترين والبائعين والباحثين عن عمل والشركات المحلية بسهولة وسرعة وموثوقية."),
     ("terms", "Terms & Conditions", "الشروط والأحكام",
-     "BAHRAIN DEALS provides a free classifieds venue connecting users in Bahrain. We do not process payments or act as an intermediary in transactions. Users are solely responsible for verifying items, meeting safely, and complying with the laws of the Kingdom of Bahrain.",
-     "توفر منصة صفقات البحرين مساحة مجانية للإعلانات المبوبة في البحرين. لا تتدخل المنصة في المعاملات المالية بين المستخدمين، ويتحمل المستخدمون مسؤولية التحقق من السلع والالتزام بقوانين مملكة البحرين."),
+     "GCC FIND GOODS provides a free classifieds venue connecting users in Bahrain. We do not process payments or act as an intermediary in transactions. Users are solely responsible for verifying items, meeting safely, and complying with the laws of the Kingdom of Bahrain.",
+     "توفر منصة جي سي سي فايند جودز مساحة مجانية للإعلانات المبوبة في البحرين. لا تتدخل المنصة في المعاملات المالية بين المستخدمين، ويتحمل المستخدمون مسؤولية التحقق من السلع والالتزام بقوانين مملكة البحرين."),
     ("privacy", "Privacy Policy", "سياسة الخصوصية",
      "We respect your privacy. Your email and phone number are only displayed publicly on listings if you explicitly choose to make them visible. We never sell personal data to third parties.",
      "نحن نحترم خصوصيتك. لا يتم عرض بريدك الإلكتروني أو رقم هاتفك للعامة إلا إذا اخترت إظهارها في إعدادات الإعلان. لن نبيع بياناتك الشخصية أبداً لأي طرف ثالث."),
