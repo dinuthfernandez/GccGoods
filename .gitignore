@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+github.txt
+supabase.txt
+*.db
+*.db-shm
+*.db-wal
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+uploads/

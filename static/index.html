@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAHRAIN DEALS — Everything You Need. Right Here in Bahrain.</title>
+  <meta name="description" content="Discover products, services, properties, jobs and opportunities from people across Bahrain. 100% free classifieds." />
+  <meta property="og:title" content="BAHRAIN DEALS — Free Classifieds in Bahrain" />
+  <meta property="og:description" content="Buy, sell, find jobs, rent property, and discover services across Bahrain." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#C8102E" />
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div id="announcement-bar"></div>
+  <header id="top-nav" class="navbar"></header>
+  <main id="app-root" class="main-container"></main>
+  <footer id="site-footer" class="footer"></footer>
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container"></div>
+
+  <script src="/static/js/i18n.js"></script>
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/components.js"></script>
+  <script src="/static/js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/static/sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>

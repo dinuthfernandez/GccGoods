@@ -1,0 +1,17 @@
+{
+  "name": "BAHRAIN DEALS",
+  "short_name": "BahrainDeals",
+  "description": "Everything You Need. Right Here in Bahrain. Free Classifieds & Marketplace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#C8102E",
+  "icons": [
+    {
+      "src": "/static/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
