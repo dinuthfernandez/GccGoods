@@ -423,7 +423,7 @@ DEFAULT_SETTINGS = {
     "site_name": "GCC FIND GOODS",
     "site_name_ar": "جي سي سي فايند جودز",
     "accent_color": "#C8102E",
-    "logo_url": "/static/favicon.svg",
+    "logo_url": "/static/logo.png",
     "hero_title_en": "Everything You Need. Right Here in Bahrain.",
     "hero_title_ar": "كل ما تحتاجه. هنا في البحرين.",
     "hero_subtitle_en": "Discover products, services, properties, jobs and opportunities from people across Bahrain.",

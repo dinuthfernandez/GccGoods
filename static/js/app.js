@@ -258,7 +258,7 @@ window.App = {
     const u = this.state.user;
     const isAdmin = u && (u.role === "admin" || u.role === "super_admin");
     const siteName = I18N.lang === "ar" ? (this.state.settings.site_name_ar || I18N.t("brand")) : (this.state.settings.site_name || I18N.t("brand"));
-    const logoUrl = this.state.settings.logo_url || "/static/favicon.svg";
+    const logoUrl = this.state.settings.logo_url || "/static/logo.png";
 
     // Announcements
     const annEl = document.getElementById("announcement-bar");

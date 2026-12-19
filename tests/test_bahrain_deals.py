@@ -53,11 +53,14 @@ class BahrainDealsE2ETest(unittest.TestCase):
         self.assertEqual(len(r.json()["locations"]), 16)
         self.assertEqual(r.json()["settings"]["site_name"], "GCC FIND GOODS")
         self.assertEqual(r.json()["settings"]["site_name_ar"], "جي سي سي فايند جودز")
+        self.assertEqual(r.json()["settings"]["logo_url"], "/static/logo.png")
         self.assertIn("GCC FIND GOODS", r.json()["pages"]["about"]["content_en"])
 
         self.assertEqual(self.client.get("/robots.txt").status_code, 200)
         self.assertEqual(self.client.get("/sitemap.xml").status_code, 200)
         self.assertEqual(self.client.get("/").status_code, 200)
+        self.assertEqual(self.client.get("/static/logo.png").status_code, 200)
+        self.assertEqual(self.client.get("/static/favicon/favicon-32x32.png").status_code, 200)
 
     def test_02_registration_login_and_listing_workflow(self):
         # Register Seller
